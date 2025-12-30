@@ -1,0 +1,5 @@
+# SQLAlchemy>=2.0.37
+mysql-connector-python
+Flask-JWT-Extended
+passlib
+Flask-SQLAlchemy
