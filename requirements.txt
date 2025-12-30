@@ -3,3 +3,4 @@ mysql-connector-python
 Flask-JWT-Extended
 passlib
 Flask-SQLAlchemy
+flask-smorest==0.46.2

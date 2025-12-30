@@ -5,7 +5,6 @@ from datetime import datetime
 
 blp = Blueprint("status", "status", url_prefix="/status")
 
-
 @blp.route("/")
 class Status(MethodView):
     @blp.response(200, StatusResponse)
